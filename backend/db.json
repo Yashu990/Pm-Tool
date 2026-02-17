@@ -1,0 +1,139 @@
+{
+    "employees": [
+        {
+            "id": 1,
+            "name": "Sarah Johnson",
+            "departmentId": 1,
+            "email": "sarah@brainwave.com",
+            "role": "Digital Project Lead"
+        },
+        {
+            "id": 4,
+            "name": "Alex Kumar",
+            "departmentId": 2,
+            "email": "alex@brainwave.com",
+            "role": "Tech Lead"
+        },
+        {
+            "id": 7,
+            "name": "Raj Patel",
+            "departmentId": 3,
+            "email": "raj@brainwave.com",
+            "role": "Firmware Engineer"
+        }
+    ],
+    "departments": [
+        {
+            "id": 1,
+            "name": "Digital Marketing",
+            "description": "Global campaign management and cross-channel synchronization.",
+            "projects": [
+                {
+                    "id": 101,
+                    "name": "Social Media Overhaul",
+                    "description": "Redesigning social media presence for 2024.",
+                    "status": "In Progress",
+                    "tasks": [
+                        {
+                            "id": 1001,
+                            "name": "Design New Instagram Layout",
+                            "dueDate": "2026-02-13",
+                            "priority": "High",
+                            "status": "Open",
+                            "assignedEmployeeId": 1,
+                            "raci": {
+                                "R": "Sarah Johnson",
+                                "A": "Sarah",
+                                "C": [],
+                                "I": []
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "name": "Software Development",
+            "description": "Scalable backend and distributed systems logic.",
+            "projects": [
+                {
+                    "id": 201,
+                    "name": "Core Banking API",
+                    "description": "Development of high-throughput financial transactions.",
+                    "status": "In Progress",
+                    "tasks": [
+                        {
+                            "id": 2001,
+                            "name": "Implement JWT Authentication",
+                            "dueDate": "2026-02-13",
+                            "priority": "High",
+                            "status": "Open",
+                            "assignedEmployeeId": 4,
+                            "raci": {
+                                "R": "Alex Kumar",
+                                "A": "Sarah",
+                                "C": [],
+                                "I": []
+                            }
+                        },
+                        {
+                            "id": 2002,
+                            "name": "Database Schema Optimization",
+                            "dueDate": "2026-02-13",
+                            "priority": "Medium",
+                            "status": "Blocked",
+                            "issue": "Waiting for final schema approval from architect.",
+                            "assignedEmployeeId": 4,
+                            "raci": {
+                                "R": "Alex Kumar",
+                                "A": "Sarah",
+                                "C": [],
+                                "I": []
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "name": "Embedded Systems",
+            "description": "Low-latency firmware and IoT integration.",
+            "projects": [
+                {
+                    "id": 301,
+                    "name": "Smart Thermostat V2",
+                    "description": "Firmware for next-gen IoT device.",
+                    "status": "In Progress",
+                    "tasks": [
+                        {
+                            "id": 3001,
+                            "name": "Refactor I2C Driver",
+                            "dueDate": "2026-02-13",
+                            "priority": "High",
+                            "status": "Open",
+                            "assignedEmployeeId": 7,
+                            "raci": {
+                                "R": "Raj Patel",
+                                "A": "Sarah",
+                                "C": [],
+                                "I": []
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "reports": [
+        {
+            "id": 1707820000001,
+            "taskId": 2002,
+            "taskName": "Database Schema Optimization",
+            "reason": "Waiting for final schema approval from architect.",
+            "timestamp": "2026-02-13T12:30:00.000Z",
+            "employeeId": 4
+        }
+    ]
+}
