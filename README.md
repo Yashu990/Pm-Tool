@@ -24,12 +24,19 @@ A high-fidelity SaaS-style project management application designed for departmen
 ## 📂 Project Structure
 
 ```text
-src/
- ├── components/       # Reusable UI components (Modals, StatCards, etc.)
- ├── data/             # Mock data for demonstration
- ├── pages/            # Main screen views (Admin, Employee, Project, etc.)
- ├── App.jsx           # Main application entry and routing
- └── index.css         # Global styles and Tailwind imports
+backend/
+ ├── server.js         # Express API server
+ ├── db.json           # Local JSON database
+ └── package.json      # Backend dependencies/scripts
+
+frontend/
+ ├── src/
+ │   ├── components/   # Reusable UI components (modals, layout, etc.)
+ │   ├── pages/        # Main screen views (Admin, Employee, Project, etc.)
+ │   └── App.jsx       # Main application entry and routing
+ ├── public/           # Static assets
+ ├── package.json      # Frontend dependencies/scripts
+ └── vite.config.js    # Vite configuration
 ```
 
 ## 🚥 Getting Started
@@ -46,13 +53,21 @@ src/
     cd Pm-Tool
     ```
 
-2.  **Install dependencies**:
+2.  **Install frontend dependencies**:
     ```bash
+    cd frontend
     npm install
     ```
 
-3.  **Run development server**:
+3.  **Run frontend development server**:
     ```bash
+    npm run dev
+    ```
+
+4.  **Run backend server (new terminal)**:
+    ```bash
+    cd backend
+    npm install
     npm run dev
     ```
 

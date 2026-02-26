@@ -1,139 +1,223 @@
 {
-    "employees": [
+  "employees": [
+    {
+      "id": 1771318661417,
+      "name": "Yogesh",
+      "email": "yogessh@brainwavetechnologie.com",
+      "departmentId": 2,
+      "role": "frontend devloper",
+      "jobTitle": "software devloper",
+      "employmentType": "Full-Time",
+      "seniority": "Mid",
+      "phone": "98456372828",
+      "location": "noida",
+      "startDate": "2026-02-17",
+      "skills": [
+        "react"
+      ],
+      "accessLevel": "Employee",
+      "status": "Active",
+      "password": "password"
+    }
+  ],
+  "departments": [
+    {
+      "id": 1,
+      "name": "Digital Marketing",
+      "description": "Global campaign management and cross-channel synchronization.",
+      "projects": []
+    },
+    {
+      "id": 2,
+      "name": "Software Development",
+      "description": "Scalable backend and distributed systems logic.",
+      "projects": [
         {
-            "id": 1,
-            "name": "Sarah Johnson",
-            "departmentId": 1,
-            "email": "sarah@brainwave.com",
-            "role": "Digital Project Lead"
+          "id": 1771319103004,
+          "name": "Frontend Admin Panel Polish",
+          "projectCode": "DEMO-FE-001",
+          "description": "Dummy project for employee flow validation: project details, dashboard cards, and task updates.",
+          "status": "In Progress",
+          "startDate": "2026-02-17",
+          "deadline": "2026-02-28",
+          "priority": "High",
+          "riskLevel": "Medium",
+          "budget": null,
+          "estimatedHours": 24,
+          "stakeholders": [
+            "PM",
+            "Engineering Lead"
+          ],
+          "successCriteria": "Employee can view and update assigned tasks across all employee screens.",
+          "dependencies": "None",
+          "notes": "Safe demo data; can be removed later.",
+          "tasks": [
+            {
+              "id": 1771319103005,
+              "name": "Refine employee dashboard spacing and CTA layout",
+              "assignedEmployeeId": 1771318661417,
+              "dueDate": "2026-02-17",
+              "priority": "High",
+              "status": "Completed",
+              "raci": {
+                "R": "Yogesh",
+                "A": "Engineering Manager",
+                "C": [
+                  "UI Designer"
+                ],
+                "I": [
+                  "PM"
+                ]
+              },
+              "issue": null
+            }
+          ]
         },
         {
-            "id": 4,
-            "name": "Alex Kumar",
-            "departmentId": 2,
-            "email": "alex@brainwave.com",
-            "role": "Tech Lead"
+          "id": 1771323841436,
+          "name": "Helmet App",
+          "projectCode": "",
+          "description": "create a webiste for user",
+          "ownerEmployeeId": 1771318661417,
+          "sponsor": "",
+          "startDate": "2026-02-17",
+          "deadline": "2026-02-18",
+          "priority": "Medium",
+          "riskLevel": "Medium",
+          "budget": null,
+          "estimatedHours": null,
+          "stakeholders": [],
+          "successCriteria": "",
+          "dependencies": "",
+          "notes": "",
+          "status": "Planned",
+          "tasks": []
         },
         {
-            "id": 7,
-            "name": "Raj Patel",
-            "departmentId": 3,
-            "email": "raj@brainwave.com",
-            "role": "Firmware Engineer"
+          "id": 1771324423627,
+          "name": "Gerocery App",
+          "projectCode": "",
+          "description": "make a grocery app for local vendor",
+          "ownerEmployeeId": 1771318661417,
+          "sponsor": "",
+          "startDate": "2026-02-17",
+          "deadline": "2026-02-25",
+          "priority": "Medium",
+          "riskLevel": "Medium",
+          "budget": null,
+          "estimatedHours": null,
+          "stakeholders": [],
+          "successCriteria": "",
+          "dependencies": "",
+          "notes": "",
+          "status": "Planned",
+          "tasks": [
+            {
+              "id": 1771324423628,
+              "name": "Frontend Architecture Design",
+              "assignedEmployeeId": 1771318661417,
+              "dueDate": "2024-01-15",
+              "priority": "High",
+              "status": "Open",
+              "raci": {
+                "R": "Yogesh",
+                "A": "Auto-Gen",
+                "C": [],
+                "I": []
+              },
+              "issue": null
+            },
+            {
+              "id": 1771324423629,
+              "name": "UI/UX Design and Prototyping",
+              "assignedEmployeeId": 1771318661417,
+              "dueDate": "2024-05-01",
+              "priority": "Medium",
+              "status": "Open",
+              "raci": {
+                "R": "Yogesh",
+                "A": "Auto-Gen",
+                "C": [],
+                "I": []
+              },
+              "issue": null
+            },
+            {
+              "id": 1771324423630,
+              "name": "Frontend Development for Vendor Dashboard",
+              "assignedEmployeeId": 1771318661417,
+              "dueDate": "2024-11-15",
+              "priority": "High",
+              "status": "Open",
+              "raci": {
+                "R": "Yogesh",
+                "A": "Auto-Gen",
+                "C": [],
+                "I": []
+              },
+              "issue": null
+            },
+            {
+              "id": 1771324423631,
+              "name": "Integration with Backend APIs",
+              "assignedEmployeeId": 1771318661417,
+              "dueDate": "2025-05-10",
+              "priority": "Medium",
+              "status": "Open",
+              "raci": {
+                "R": "Yogesh",
+                "A": "Auto-Gen",
+                "C": [],
+                "I": []
+              },
+              "issue": null
+            },
+            {
+              "id": 1771324423632,
+              "name": "UI Testing and Optimization",
+              "assignedEmployeeId": 1771318661417,
+              "dueDate": "2025-10-01",
+              "priority": "Medium",
+              "status": "Open",
+              "raci": {
+                "R": "Yogesh",
+                "A": "Auto-Gen",
+                "C": [],
+                "I": []
+              },
+              "issue": null
+            },
+            {
+              "id": 1771324423633,
+              "name": "Bug Fixing and Final Adjustments",
+              "assignedEmployeeId": 1771318661417,
+              "dueDate": "2026-01-20",
+              "priority": "High",
+              "status": "Open",
+              "raci": {
+                "R": "Yogesh",
+                "A": "Auto-Gen",
+                "C": [],
+                "I": []
+              },
+              "issue": null
+            }
+          ]
         }
-    ],
-    "departments": [
-        {
-            "id": 1,
-            "name": "Digital Marketing",
-            "description": "Global campaign management and cross-channel synchronization.",
-            "projects": [
-                {
-                    "id": 101,
-                    "name": "Social Media Overhaul",
-                    "description": "Redesigning social media presence for 2024.",
-                    "status": "In Progress",
-                    "tasks": [
-                        {
-                            "id": 1001,
-                            "name": "Design New Instagram Layout",
-                            "dueDate": "2026-02-13",
-                            "priority": "High",
-                            "status": "Open",
-                            "assignedEmployeeId": 1,
-                            "raci": {
-                                "R": "Sarah Johnson",
-                                "A": "Sarah",
-                                "C": [],
-                                "I": []
-                            }
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "id": 2,
-            "name": "Software Development",
-            "description": "Scalable backend and distributed systems logic.",
-            "projects": [
-                {
-                    "id": 201,
-                    "name": "Core Banking API",
-                    "description": "Development of high-throughput financial transactions.",
-                    "status": "In Progress",
-                    "tasks": [
-                        {
-                            "id": 2001,
-                            "name": "Implement JWT Authentication",
-                            "dueDate": "2026-02-13",
-                            "priority": "High",
-                            "status": "Open",
-                            "assignedEmployeeId": 4,
-                            "raci": {
-                                "R": "Alex Kumar",
-                                "A": "Sarah",
-                                "C": [],
-                                "I": []
-                            }
-                        },
-                        {
-                            "id": 2002,
-                            "name": "Database Schema Optimization",
-                            "dueDate": "2026-02-13",
-                            "priority": "Medium",
-                            "status": "Blocked",
-                            "issue": "Waiting for final schema approval from architect.",
-                            "assignedEmployeeId": 4,
-                            "raci": {
-                                "R": "Alex Kumar",
-                                "A": "Sarah",
-                                "C": [],
-                                "I": []
-                            }
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "id": 3,
-            "name": "Embedded Systems",
-            "description": "Low-latency firmware and IoT integration.",
-            "projects": [
-                {
-                    "id": 301,
-                    "name": "Smart Thermostat V2",
-                    "description": "Firmware for next-gen IoT device.",
-                    "status": "In Progress",
-                    "tasks": [
-                        {
-                            "id": 3001,
-                            "name": "Refactor I2C Driver",
-                            "dueDate": "2026-02-13",
-                            "priority": "High",
-                            "status": "Open",
-                            "assignedEmployeeId": 7,
-                            "raci": {
-                                "R": "Raj Patel",
-                                "A": "Sarah",
-                                "C": [],
-                                "I": []
-                            }
-                        }
-                    ]
-                }
-            ]
-        }
-    ],
-    "reports": [
-        {
-            "id": 1707820000001,
-            "taskId": 2002,
-            "taskName": "Database Schema Optimization",
-            "reason": "Waiting for final schema approval from architect.",
-            "timestamp": "2026-02-13T12:30:00.000Z",
-            "employeeId": 4
-        }
-    ]
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Embedded Systems",
+      "description": "Low-latency firmware and IoT integration.",
+      "projects": []
+    },
+    {
+      "id": 4,
+      "name": "Procurement",
+      "description": "Strategic sourcing, vendor governance, and contract lifecycle management.",
+      "projects": []
+    }
+  ],
+  "reports": []
 }
